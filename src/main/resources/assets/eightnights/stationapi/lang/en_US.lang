@@ -1,2 +1,32 @@
 tile.@.hanukkiah.name=Hanukkiah
 tile.@.candle.name=Candle
+tile.@.dreidel.name=Dreidel
+tile.@.gelt_stack.name=Stack of Gelt
+tile.@.garland.name=Festive Garland
+
+item.@.gelt.name=Gelt
+item.@.latkes.name=Latkes
+item.@.latkes_sourcream.name=Latkes with Sour Cream
+item.@.latkes_applesauce.name=Latkes with Applesauce
+item.@.challah.name=Challah
+item.@.pontshke.name=Sufganiyah
+item.@.rugelach.name=Rugelach
+
+probe.@.result=Result:
+probe.@.spinning=Spinning...
+probe.@.dreidel.nun=Nun
+probe.@.dreidel.giml=Giml
+probe.@.dreidel.hey=Hey
+probe.@.dreidel.shin=Shin
+
+gcapi3.@.root.interactions.name=EightNights Interactions
+gcapi3.@.dreidel.result_particle.name=Show Dreidel Result Particle
+gcapi3.@.dreidel.result_particle.desc=Dreidel after spinning emits particle showing the result.
+gcapi3.@.dreidel.spin_particle.name=Show Dreidel Spin Particles
+gcapi3.@.dreidel.spin_particle.desc=Dreidel when spinning emits dust-like particles.
+gcapi3.@.dreidel.simple_rand.name=Classic Random NumberGen for Dreidel
+gcapi3.@.dreidel.simple_rand.desc=Use simple random number generation for Dreidel spin results.
+gcapi3.@.gelt.round_up.name=Round Up Gelt Count
+gcapi3.@.gelt.round_up.desc=When right-clicking on Gelt Stack, it takes half of Gelt from it. For odd numbers, set true to round up, false to round down.
+
+tab.@.creative_tab.name=EightNights

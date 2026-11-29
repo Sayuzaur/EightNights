@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "eightnights:latkes"
+    },
+    {
+      "item": "eightnights:latkes"
+    },
+    {
+      "item": "minecraft:apple"
+    }
+  ],
+  "result": {
+    "item": "eightnights:latkes_applesauce",
+    "count": 2
+  }
+}

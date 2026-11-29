@@ -1,0 +1,50 @@
+{
+	"format_version": "1.9.0",
+	"ambientocclusion": false,
+	"textures": {
+		"all":"eightnights:block/gelt_stack",
+		"particle":"#all"
+	},
+	"texture_size": [8, 8],
+	"elements": [
+		{
+			"from": [7, 0, 8],
+			"to": [9, 1, 10],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 4, 2], "texture": "#all"},
+				"east": {"uv": [4, 0, 8, 2], "texture": "#all"},
+				"south": {"uv": [8, 0, 12, 2], "texture": "#all"},
+				"west": {"uv": [12, 0, 16, 2], "texture": "#all"},
+				"up": {"uv": [0, 2, 4, 6], "texture": "#all"},
+				"down": {"uv": [4, 2, 8, 6], "texture": "#all"}
+			}
+		},
+		{
+			"from": [8, 0, 6],
+			"to": [10, 1, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 0, 6]},
+			"faces": {
+				"north": {"uv": [4, 6, 8, 8], "texture": "#all"},
+				"east": {"uv": [8, 0, 12, 2], "texture": "#all"},
+				"south": {"uv": [12, 0, 16, 2], "texture": "#all"},
+				"west": {"uv": [0, 0, 4, 2], "texture": "#all"},
+				"up": {"uv": [0, 2, 4, 6], "texture": "#all"},
+				"down": {"uv": [8, 2, 12, 6], "texture": "#all"}
+			}
+		},
+		{
+			"from": [5, 0, 7],
+			"to": [7, 1, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5, 0, 7]},
+			"faces": {
+				"north": {"uv": [12, 0, 16, 2], "texture": "#all"},
+				"east": {"uv": [4, 6, 8, 8], "texture": "#all"},
+				"south": {"uv": [4, 0, 8, 2], "texture": "#all"},
+				"west": {"uv": [0, 6, 4, 8], "texture": "#all"},
+				"up": {"uv": [12, 2, 16, 6], "texture": "#all"},
+				"down": {"uv": [8, 2, 12, 6], "texture": "#all"}
+			}
+		}
+	]
+}

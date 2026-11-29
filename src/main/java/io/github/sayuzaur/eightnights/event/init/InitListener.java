@@ -25,6 +25,6 @@ public class InitListener {
 
     @EventListener
     private static void serverInit(InitEvent event) {
-        LOGGER.info("{} loaded.", NAMESPACE.toString());
+        LOGGER.info("Successfully lit up all candles.");
     }
 }

@@ -4,12 +4,12 @@
   "version": "${version}",
 
   "name": "EightNights",
-  "description": "Celebrate holidays with new items!",
+  "description": "Light candles, play dreidel, share chocolate gelt, and prepare traditional dishes to celebrate Hanukkah.",
   "authors": [
     "Sayuzaur"
   ],
   "contact": {
-    "homepage": "https://github.com/Sayuzaur",
+    "homepage": "https://modrinth.com/mod/eightnights",
     "sources": "https://github.com/Sayuzaur/EightNights"
   },
 
@@ -20,20 +20,37 @@
   "entrypoints": {
     "stationapi:event_bus": [
       "io.github.sayuzaur.eightnights.event.init.InitListener",
-      "io.github.sayuzaur.eightnights.event.init.BlockListener"
+      "io.github.sayuzaur.eightnights.event.init.BlockListener",
+      "io.github.sayuzaur.eightnights.event.init.ItemListener"
     ],
     "stationapi:event_bus_client": [
     ],
     "stationapi:event_bus_server": [
+    ],
+    "bhcreative:event_bus": [
+      "io.github.sayuzaur.eightnights.compat.bhcreative.CreativeTabListener"
+    ],
+    "gcapi3": [
+      "io.github.sayuzaur.eightnights.compat.gcapi3.EightNightsConfig"
+    ],
+    "whatsthis": [
+      "io.github.sayuzaur.eightnights.compat.whatsthis.ProbeInfoListener"
     ]
   },
   "mixins": [
     "eightnights.mixins.json"
   ],
 
+  "suggests": {
+    "alwaysmoreitems": "*",
+    "bhcreative": "*",
+    "gcapi3": "*",
+    "whatsthis": "*"
+  },
   "depends": {
     "minecraft": "1.0.0-beta.7.3",
     "stationapi": ">=2.0.0-alpha.6.4",
-    "foodies": ">=1.1.4"
+    "foodies": ">=1.1.4",
+    "farn_util": ">=3.3.2-babric"
   }
 }

@@ -41,7 +41,7 @@ public class Hanukkiah extends TemplateBlock {
     public static final BooleanProperty LIT;
 
     static {
-        HORIZONTAL_FACING = Properties.FACING;
+        HORIZONTAL_FACING = Properties.HORIZONTAL_FACING;
         NUM_CANDLES = IntProperty.of("number_of_candles", 0, 9);
         LIT = BooleanProperty.of("lit");
     }
@@ -73,7 +73,7 @@ public class Hanukkiah extends TemplateBlock {
 
     @Override
     public BlockState getPlacementState(ItemPlacementContext context) {
-        return getStateManager().getDefaultState().with(HORIZONTAL_FACING,context.getHorizontalPlayerFacing()).with(NUM_CANDLES, 0).with(LIT, true);
+        return getStateManager().getDefaultState().with(HORIZONTAL_FACING,context.getHorizontalPlayerFacing().getOpposite()).with(NUM_CANDLES, 0).with(LIT, true);
     }
 
     @Environment(EnvType.CLIENT)
@@ -116,7 +116,7 @@ public class Hanukkiah extends TemplateBlock {
 
     @Override
     public boolean canPlaceAt(World world, int x, int y, int z, int side) {
-        return super.canPlaceAt(world, x, y, z) && canPlaceOnTop(world, x, y - 1, z);
+        return super.canPlaceAt(world, x, y, z) && canPlaceOnTop(world, x, y - 1, z) && world.getBlockState(x, y, z).getMaterial() != Material.WATER;
     }
 
     protected final void breakIfCannotStay(World world, int x, int y, int z) {
@@ -138,9 +138,8 @@ public class Hanukkiah extends TemplateBlock {
         Item candleItem = BlockListener.CANDLE.asItem();
         int candles = state.get(NUM_CANDLES);
         if (!world.isRemote) {
-
-                //REMOVE CANDLES
             if (userHand == null) {
+                //REMOVE CANDLES
                 if (candles > 0) {
                     float varX = x + 0.5F;
                     float varY = y + 0.5F;
@@ -156,9 +155,8 @@ public class Hanukkiah extends TemplateBlock {
                 } else {
                     return false;
                 }
-
-                //PLACE CANDLES
             } else if (userHand.itemId == candleItem.id) {
+                //PLACE CANDLES
                 if (candles < 9) {
                     world.setBlockState(x, y, z, state.with(NUM_CANDLES, candles + 1));
                     userHand.count--;
@@ -167,9 +165,8 @@ public class Hanukkiah extends TemplateBlock {
                 } else {
                     return false;
                 }
-
-                //LIT
             } else if (userHand.isIn(ItemTags.IGNITERS, ItemTagContext.of(userHand))) {
+                //LIT
                 if (candles > 0) {
                     boolean isLit = state.get(LIT);
                     if (isLit) {

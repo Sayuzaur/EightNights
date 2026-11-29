@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "stack_size=1": [
+      { "model": "eightnights:block/gelt_stack_small" },
+      { "model": "eightnights:block/gelt_stack_small", "y": 90 },
+      { "model": "eightnights:block/gelt_stack_small", "y": 180 },
+      { "model": "eightnights:block/gelt_stack_small", "y": 270 }
+    ],
+    "stack_size=2": [
+      { "model": "eightnights:block/gelt_stack_medium" },
+      { "model": "eightnights:block/gelt_stack_medium", "y": 90 },
+      { "model": "eightnights:block/gelt_stack_medium", "y": 180 },
+      { "model": "eightnights:block/gelt_stack_medium", "y": 270 }
+    ],
+    "stack_size=3": [
+      { "model": "eightnights:block/gelt_stack_big" },
+      { "model": "eightnights:block/gelt_stack_big", "y": 90 },
+      { "model": "eightnights:block/gelt_stack_big", "y": 180 },
+      { "model": "eightnights:block/gelt_stack_big", "y": 270 }
+    ]
+  }
+}

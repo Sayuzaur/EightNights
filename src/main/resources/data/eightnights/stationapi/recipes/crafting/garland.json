@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "s s",
+    "ppp",
+    " d "
+  ],
+  "key": {
+    "s": {
+      "tag": "c:strings"
+    },
+    "p": {
+      "item": "minecraft:paper"
+    },
+    "d": {
+      "item": "minecraft:dye",
+      "damage": 4
+    }
+  },
+  "result": {
+    "item": "eightnights:garland",
+    "count": 8
+  }
+}

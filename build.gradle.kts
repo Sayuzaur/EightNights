@@ -90,6 +90,7 @@ dependencies {
 	modImplementation("maven.modrinth:retrocommands:${project.properties["retrocommands_version"]}")
 
 	modImplementation("net.danygames2014:WhatsThis:${project.properties["whatsthis_version"]}")
+	//modCompileOnly("net.danygames2014:WhatsThis:${project.properties["whatsthis_version"]}")
 
 	modImplementation("maven.modrinth:freecam-stationapi:${project.properties["freecam-stapi_version"]}")
 

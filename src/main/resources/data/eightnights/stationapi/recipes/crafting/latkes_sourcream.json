@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "eightnights:latkes"
+    },
+    {
+      "item": "eightnights:latkes"
+    },
+    {
+      "tag": "c:buckets/milk"
+    }
+  ],
+  "result": {
+    "item": "eightnights:latkes_sourcream",
+    "count": 2
+  }
+}

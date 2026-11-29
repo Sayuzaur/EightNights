@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " h ",
+    "www",
+    " e "
+  ],
+  "key": {
+    "e": {
+      "tag": "c:eggs/chicken"
+    },
+    "w": {
+      "tag": "c:crops/wheat"
+    },
+    "h": {
+      "item": "foodies:honey"
+    }
+  },
+  "result": {
+    "item": "eightnights:challah"
+  }
+}

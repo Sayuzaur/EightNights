@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "s",
+    "p"
+  ],
+  "key": {
+    "s": {
+      "tag": "c:sticks/wooden"
+    },
+    "p": {
+      "tag": "c:planks"
+    }
+  },
+  "result": {
+    "item": "eightnights:dreidel"
+  }
+}

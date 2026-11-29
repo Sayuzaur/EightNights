@@ -1,0 +1,84 @@
+{
+	"ambientocclusion": false,
+	"textures": {
+		"all":"eightnights:block/dreidel",
+		"particle":"#all"
+	},
+	"elements": [
+		{
+			"name": "tip1",
+			"from": [7.75, 0, 7.75],
+			"to": [8.25, 0.5, 8.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [0, 0, 1, 1], "texture": "#all"},
+				"east": {"uv": [1, 0, 2, 1], "texture": "#all"},
+				"south": {"uv": [2, 0, 3, 1], "texture": "#all"},
+				"west": {"uv": [3, 0, 4, 1], "texture": "#all"},
+				"down": {"uv": [4, 0, 5, 1], "texture": "#all"}
+			}
+		},
+		{
+			"name": "tip2",
+			"from": [7.5, 0.5, 7.5],
+			"to": [8.5, 1, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 1, 7]},
+			"faces": {
+				"north": {"uv": [0, 1, 2, 2], "texture": "#all"},
+				"east": {"uv": [2, 1, 4, 2], "texture": "#all"},
+				"south": {"uv": [4, 1, 6, 2], "texture": "#all"},
+				"west": {"uv": [6, 1, 8, 2], "texture": "#all"},
+				"down": {"uv": [8, 0, 10, 2], "texture": "#all"}
+			}
+		},
+		{
+			"name": "body",
+			"from": [6.75, 1, 6.75],
+			"to": [9.25, 3.5, 9.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6, 2, 8]},
+			"faces": {
+				"north": {"uv": [0, 2, 5, 7], "texture": "#all"},
+				"east": {"uv": [5, 2, 10, 7], "texture": "#all"},
+				"south": {"uv": [0, 7, 5, 12], "texture": "#all"},
+				"west": {"uv": [5, 7, 10, 12], "texture": "#all"},
+				"up": {"uv": [10, 2, 15, 7], "texture": "#all"},
+				"down": {"uv": [10, 2, 15, 7], "texture": "#all"}
+			}
+		},
+		{
+			"name": "handle",
+			"from": [7.75, 3.5, 7.75],
+			"to": [8.25, 5, 8.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 3, 7]},
+			"faces": {
+				"north": {"uv": [15, 0, 16, 3], "texture": "#all"},
+				"east": {"uv": [15, 3, 16, 6], "texture": "#all"},
+				"south": {"uv": [15, 6, 16, 9], "texture": "#all"},
+				"west": {"uv": [15, 9, 16, 12], "texture": "#all"},
+				"up": {"uv": [14, 0, 15, 1], "texture": "#all"}
+			}
+		}
+	],
+	"display": {
+		"gui": {
+			"rotation": [ 30, 225, 0 ],
+			"translation": [ 0, 12, 0],
+			"scale":[ 2.5, 2.5, 2.5 ]
+		},
+		"ground": {
+			"rotation": [ 0, 0, 0 ],
+			"translation": [ 0, 3, 0],
+			"scale":[ 0.7, 0.7, 0.7 ]
+		},
+		"thirdperson_righthand": {
+			"rotation": [ 75, 45, 0 ],
+			"translation": [ 0, 2.5, 4],
+			"scale": [ 0.8, 0.8, 0.8 ]
+		},
+		"firstperson_righthand": {
+			"rotation": [ 0, 45, 0 ],
+			"translation": [ 0, 5, 0 ],
+			"scale": [ 0.9, 0.9, 0.9 ]
+		}
+	}
+}

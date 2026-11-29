@@ -1,0 +1,75 @@
+{
+  "variants": {
+    "dreidel_state=spinning": {
+      "model": "eightnights:block/dreidel-spinning"
+    },
+
+    "facing=north,dreidel_state=nun": {
+      "model": "eightnights:block/dreidel-nun",
+      "y": 180
+    },
+    "facing=east,dreidel_state=nun": {
+      "model": "eightnights:block/dreidel-nun",
+      "y": 270
+    },
+    "facing=south,dreidel_state=nun": {
+      "model": "eightnights:block/dreidel-nun",
+      "y": 0
+    },
+    "facing=west,dreidel_state=nun": {
+      "model": "eightnights:block/dreidel-nun",
+      "y": 90
+    },
+
+    "facing=north,dreidel_state=giml": {
+      "model": "eightnights:block/dreidel-giml",
+      "y": 180
+    },
+    "facing=east,dreidel_state=giml": {
+      "model": "eightnights:block/dreidel-giml",
+      "y": 270
+    },
+    "facing=south,dreidel_state=giml": {
+      "model": "eightnights:block/dreidel-giml",
+      "y": 0
+    },
+    "facing=west,dreidel_state=giml": {
+      "model": "eightnights:block/dreidel-giml",
+      "y": 90
+    },
+
+    "facing=north,dreidel_state=hey": {
+      "model": "eightnights:block/dreidel-hey",
+      "y": 180
+    },
+    "facing=east,dreidel_state=hey": {
+      "model": "eightnights:block/dreidel-hey",
+      "y": 270
+    },
+    "facing=south,dreidel_state=hey": {
+      "model": "eightnights:block/dreidel-hey",
+      "y": 0
+    },
+    "facing=west,dreidel_state=hey": {
+      "model": "eightnights:block/dreidel-hey",
+      "y": 90
+    },
+
+    "facing=north,dreidel_state=shin": {
+      "model": "eightnights:block/dreidel-shin",
+      "y": 180
+    },
+    "facing=east,dreidel_state=shin": {
+      "model": "eightnights:block/dreidel-shin",
+      "y": 270
+    },
+    "facing=south,dreidel_state=shin": {
+      "model": "eightnights:block/dreidel-shin",
+      "y": 0
+    },
+    "facing=west,dreidel_state=shin": {
+      "model": "eightnights:block/dreidel-shin",
+      "y": 90
+    }
+  }
+}
